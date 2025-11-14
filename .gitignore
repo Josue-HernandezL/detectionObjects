@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+.env
+*.log
+
+# VS Code
+.vscode/
+
+# Ultralytics / runs
+runs/
+
+# Model weights and data
+*.pt
+capturas/
+
+# OS files
+.DS_Store
+Thumbs.db
